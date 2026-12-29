@@ -1,0 +1,2 @@
+conf.gem github: "skinnyjames/mruby-dbus", branch: "main"
+conf.linker.flags += ['-lsystemd']

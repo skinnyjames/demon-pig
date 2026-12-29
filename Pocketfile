@@ -1,0 +1,5 @@
+import do
+  remote github: "skinnyjames/sumi" # components
+  remote github: "skinnyjames/thumbs" # keyboard
+  remote github: "skinnyjames/pamphlet" # leaflet port
+end

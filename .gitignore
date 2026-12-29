@@ -1,0 +1,5 @@
+vendor/
+bin/
+compositions/
+tile-downloads/
+barista.lock
